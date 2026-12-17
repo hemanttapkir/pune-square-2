@@ -249,6 +249,7 @@ export default function HomePage()
     setQuery(locality);
     setCurrentPage(1);
   }
+  
   return (
     <>
       <section className="hero-v2">

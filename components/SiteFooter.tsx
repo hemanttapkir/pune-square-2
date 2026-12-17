@@ -50,7 +50,6 @@ export default function SiteFooter() {
           <span>© 2026 Pune Rera. Informational content only — verify project and pricing details directly with the developer.</span>
           <span className="foot-bottom-right">
             <span>Pune, Maharashtra</span>
-            <Link href="/admin" className="foot-admin-link">Admin</Link>
           </span>
         </div>
       </div>

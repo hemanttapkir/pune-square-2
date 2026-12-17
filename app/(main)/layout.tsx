@@ -40,6 +40,7 @@ export default function RootLayout({
       lang="en"
       className={`${fraunces.variable} ${workSans.variable} ${spaceGrotesk.variable}`}
       suppressHydrationWarning>
+        
   <body suppressHydrationWarning>
         <AppChrome>{children}</AppChrome>
       </body>
